@@ -9,7 +9,7 @@
 ## Coupon page
 1. The coupon page **shall** display all the unread coupons in **bold** letters.
 
-![Coupon List Page](https://www.s2smartech.com/my_api/pictures/Coupon%20list%20page.jpg)
+![Coupon List Page](https://www.s2smartech.com/my_api/pictures/Coupon%20lists%20page.jpg)
 
 2. There **shall** be a menu button at the end of each coupon list.
 3. Clicking the menu button **shall** give user following options:
